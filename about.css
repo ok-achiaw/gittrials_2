@@ -17,3 +17,7 @@ p{
         height: 1vh;
         margin: 0 auto;
 }
+
+#desp {
+    white-space: pre-line;
+}

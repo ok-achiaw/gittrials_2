@@ -96,3 +96,7 @@ form:hover{
 #prompte:hover{
     background-color: rgba(229, 234, 240, 1);
 }
+
+#desp {
+    white-space: pre-line;
+}
